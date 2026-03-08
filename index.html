@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM Assignment #7 – Dynamic Elements</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <div class="page-wrapper">
+
+      <header>
+        <p class="eyebrow">JavaScript DOM</p>
+        <h1>Assignment #7</h1>
+        <p class="sub">Dynamic Elements &amp; Event Delegation</p>
+      </header>
+
+      <div class="card">
+
+        <div class="input-row">
+          <input type="text" id="item-input" placeholder="Type a new item…" />
+          <button id="btn-add">Add Item</button>
+        </div>
+
+        <ul id="item-list"></ul>
+
+        <div class="list-footer">
+          <p id="item-counter">Total items: 0</p>
+          <button id="btn-clear">Clear All</button>
+        </div>
+
+      </div>
+
+      <p class="hint">✓ to <strong>complete</strong> &nbsp;·&nbsp; ✕ to <strong>delete</strong></p>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
